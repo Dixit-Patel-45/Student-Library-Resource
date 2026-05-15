@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Study Mates - Study Platform</title>
+    <meta name="description"
+        content="Study materials, notes, papers, lab files & playlists for GTU Computer, CS, CSE, and IT students.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Loading Animation -->
+    <div id="loader" class="loader-container">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">GTU Study Mates</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#materials">Study Materials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container center-text fade-in">
+            <h1>Ultimate Study Platform for GTU Computer, CS, CSE, and IT Students</h1>
+            <p class="subtitle">Study materials, notes, papers, lab files & playlists for every subject — semester wise,
+                well organized, and 100% free.</p>
+            <a href="#materials" class="btn btn-primary"><i class="fas fa-book-open"></i> Explore Semesters</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container center-text fade-in">
+            <h2 class="section-title">About GTU Study Mates</h2>
+            <p class="about-text">
+                <b>GTU Study Mates</b> is your one-stop platform for all study materials related to GTU Computer
+                Engineering, CS, CSE, and IT subjects. Our goal is to simplify your learning by providing complete
+                syllabus-based resources for every subject of every semester.
+                <br><br>
+                Whether you need quick paper solutions, detailed notes, or subject-wise playlists, everything is
+                organized in one place to save your time and help you prepare better.
+                <br><br>
+                <span class="sub-text">On this website, you will find:</span>
+            </p>
+
+            <div class="feature-grid">
+                <div class="feature-card"><i class="fas fa-video"></i> Playlist</div>
+                <div class="feature-card"><i class="far fa-file-alt"></i> GTU Papers</div>
+                <div class="feature-card"><i class="fas fa-pen-nib"></i> Paper Solutions</div>
+                <div class="feature-card"><i class="fas fa-check-square" style="color: #28a745;"></i> IMP</div>
+                <div class="feature-card"><i class="fas fa-question-circle" style="color: #dc3545;"></i> IMP QNA</div>
+                <div class="feature-card"><i class="fas fa-star text-warning"></i> MIMP QNA</div>
+                <div class="feature-card"><i class="fas fa-book" style="color: #dc3545;"></i> GTU Books</div>
+                <div class="feature-card"><i class="fas fa-flask" style="color: #6f42c1;"></i> Lab Manual</div>
+                <div class="feature-card"><i class="fas fa-hand-holding-pen" style="color: #fd7e14;"></i> Handwritten
+                    Notes</div>
+                <div class="feature-card"><i class="fas fa-box-open" style="color: #8b4513;"></i> Enough Study Material
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section bg-light fade-in">
+        <div class="container center-text">
+            <h2 class="section-title">Search Resources</h2>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search for subjects, notes, papers...">
+                <button id="searchBtn" class="btn btn-primary"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Semester Section -->
+    <section id="materials" class="semesters">
+        <div class="container center-text fade-in">
+            <h2 class="section-title">Select a Semester</h2>
+            <div class="semester-grid" id="semesterGrid">
+                <!-- Dynamically generated semester cards -->
+                <div class="semester-card" data-sem="1-2">First Year <br> (Sem 1 & 2)</div>
+                <div class="semester-card" data-sem="3">Semester 3</div>
+                <div class="semester-card" data-sem="4">Semester 4</div>
+                <div class="semester-card" data-sem="5">Semester 5</div>
+                <div class="semester-card" data-sem="6">Semester 6</div>
+                <div class="semester-card" data-sem="7">Semester 7</div>
+                <div class="semester-card" data-sem="8">Semester 8</div>
+                <div class="semester-card" data-sem="100">100 Points Activity</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Dynamic Content -->
+    <div id="resourceModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modalTitle" class="modal-title">Semester Resources</h2>
+            <div id="modalBody" class="modal-body">
+                <!-- Content will be injected here via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact fade-in">
+        <div class="container center-text">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="contact-subtitle">If you have any queries, feedback, or suggestions, feel free to reach out using
+                the form below.</p>
+
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container center-text">
+            <h3 class="footer-title">Connect with Us</h3>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Study Mates | All Rights Reserved</p>
+                <p class="made-with">Made By Dixit Patel <i class="fas fa-heart text-danger"></i></p>
+                <div class="footer-links">
+                    <a href="#">DMCA</a>
+                    <a href="#">Disclaimer</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">About Us</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
