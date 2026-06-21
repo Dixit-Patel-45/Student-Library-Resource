@@ -257,6 +257,7 @@ header {
     transition: var(--transition);
     font-size: 0.95rem;
     border: 1px solid #f0f0f0;
+    text-decoration: none;
 }
 
 .feature-card:hover {
@@ -615,4 +616,93 @@ footer {
     .search-container button {
         width: 100%;
     }
+}
+
+/* Authentication Pages (Login/Signup) */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--bg-light) 0%, #e2e8f0 100%);
+}
+
+.login-section {
+    width: 100%;
+    padding: 20px;
+}
+
+.login-container {
+    background: white;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-lg);
+}
+
+.login-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.login-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+.login-form .form-group {
+    margin-bottom: 20px;
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.login-form label i {
+    color: var(--primary-color);
+    margin-right: 5px;
+    width: 16px;
+    text-align: center;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.login-form input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.1);
+    outline: none;
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.signup-link, .login-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.signup-link:hover, .login-link:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
 }

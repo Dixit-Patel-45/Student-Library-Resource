@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playlists - GTU Study Mates</title>
+    <meta name="description" content="Select engineering subject playlists from Gate Smashers or Ayan Memon.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .playlist-page {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #f8fafc;
+            padding: 20px;
+        }
+        .playlist-container {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 650px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+        .playlist-title {
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+            background: linear-gradient(to right, #38bdf8, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+        }
+        .playlist-subtitle {
+            color: #94a3b8;
+            margin-bottom: 40px;
+            font-size: 1.05rem;
+        }
+        .playlist-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 30px;
+        }
+        @media (max-width: 580px) {
+            .playlist-options {
+                grid-template-columns: 1fr;
+            }
+        }
+        .playlist-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 30px 20px;
+            text-decoration: none;
+            color: #f8fafc;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .playlist-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(239, 68, 68, 0.1) 0%, rgba(239, 68, 68, 0) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .playlist-card:hover::before {
+            opacity: 1;
+        }
+        .playlist-card:hover {
+            transform: translateY(-8px);
+            border-color: #ef4444;
+            box-shadow: 0 12px 24px rgba(239, 68, 68, 0.15);
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .playlist-icon {
+            font-size: 3rem;
+            color: #ef4444;
+            margin-bottom: 20px;
+            transition: transform 0.4s ease;
+        }
+        .playlist-card:hover .playlist-icon {
+            transform: scale(1.15) rotate(5deg);
+        }
+        .playlist-card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .playlist-card-desc {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            line-height: 1.4;
+        }
+        .back-home-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #94a3b8;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            font-size: 0.95rem;
+            margin-top: 10px;
+        }
+        .back-home-btn:hover {
+            color: #f8fafc;
+        }
+    </style>
+</head>
+<body class="playlist-page">
+    <div class="container" style="max-width: 650px; padding: 0;">
+        <div class="playlist-container fade-in">
+            <h2 class="playlist-title">Subject Playlists</h2>
+            <p class="playlist-subtitle">Choose a YouTube playlist creator to start studying</p>
+            
+            <div class="playlist-options">
+                <a href="https://www.youtube.com/@GateSmashers/playlists" target="_blank" class="playlist-card">
+                    <div class="playlist-icon"><i class="fab fa-youtube"></i></div>
+                    <div class="playlist-card-title">Gate Smashers</div>
+                    <div class="playlist-card-desc">Best for conceptual CSE/IT subject learning and exam prep.</div>
+                </a>
+                
+                <a href="https://www.youtube.com/@ayanmemon2926/playlists" target="_blank" class="playlist-card">
+                    <div class="playlist-icon"><i class="fab fa-youtube" style="color: #ff0000;"></i></div>
+                    <div class="playlist-card-title">Ayan Memon</div>
+                    <div class="playlist-card-desc">GTU-focused subject explanation and video lecture series.</div>
+                </a>
+            </div>
+            
+            <a href="index.html" class="back-home-btn"><i class="fas fa-arrow-left"></i> Back to Home</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
